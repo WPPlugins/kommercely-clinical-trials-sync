@@ -1,0 +1,61 @@
+/**
+ * Kommercely Clinical Trials Sync settings page styles.
+ */
+
+.kcts-settings .kcts-actions {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.kcts-settings .kcts-result {
+	max-width: 800px;
+}
+
+.kcts-settings .kcts-result .notice {
+	margin: 8px 0 16px;
+}
+
+.kcts-settings .kcts-result ul {
+	list-style: disc;
+	margin: 0 0 8px 20px;
+}
+
+.kcts-settings .kcts-status,
+.kcts-settings .kcts-log {
+	margin-top: 12px;
+	max-width: 1000px;
+}
+
+.kcts-settings .kcts-level {
+	font-weight: 600;
+}
+
+.kcts-settings .kcts-level--error {
+	color: #b32d2e;
+}
+
+.kcts-settings .kcts-level--warning {
+	color: #996800;
+}
+
+.kcts-settings .kcts-level--success {
+	color: #007017;
+}
+
+.kcts-settings [hidden] {
+	display: none;
+}
+
+.kcts-settings .kcts-check {
+	display: block;
+	margin: 0 0 6px;
+}
+
+.kcts-settings .kcts-intro {
+	max-width: 800px;
+}
+
+.kcts-settings .notice-warning {
+	border-left-color: #dba617;
+}

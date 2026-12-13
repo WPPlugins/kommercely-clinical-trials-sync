@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kommercely/trial-list",
+	"version": "1.0.0",
+	"title": "Clinical Trials: Trial List",
+	"category": "widgets",
+	"icon": "clipboard",
+	"description": "A searchable list of your open clinical trials with condition, location, phase and status filters.",
+	"keywords": [ "clinical trials", "studies", "research", "recruitment" ],
+	"textdomain": "kommercely-clinical-trials-sync",
+	"attributes": {
+		"perPage": {
+			"type": "number",
+			"default": 20
+		},
+		"orderBy": {
+			"type": "string",
+			"enum": [ "date", "updated", "title" ],
+			"default": "date"
+		},
+		"showFilters": {
+			"type": "boolean",
+			"default": true
+		},
+		"showFacts": {
+			"type": "boolean",
+			"default": true
+		},
+		"source": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "kcts-trial-list-editor",
+	"style": "kcts"
+}

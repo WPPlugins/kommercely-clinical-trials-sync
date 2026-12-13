@@ -1,0 +1,244 @@
+/**
+ * Kommercely Clinical Trials Sync front-end styles.
+ *
+ * Deliberately light so the active theme controls fonts and colors.
+ */
+
+.kcts-trials .screen-reader-text,
+.kcts-trial .screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+/* Long words, such as email addresses, wrap on small screens. */
+.kcts-trial,
+.kcts-trials {
+	overflow-wrap: break-word;
+}
+
+.kcts-contact__email,
+.kcts-contact__phone,
+.kcts-location__facility {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+/* Filters */
+.kcts-filters {
+	align-items: flex-end;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin: 0 0 1.5rem;
+}
+
+.kcts-filter {
+	display: flex;
+	flex: 1 1 11rem;
+	flex-direction: column;
+	gap: 0.25rem;
+	margin: 0;
+}
+
+.kcts-filter--search {
+	flex-basis: 16rem;
+}
+
+.kcts-filter label {
+	font-size: 0.875em;
+	font-weight: 600;
+}
+
+.kcts-filter select,
+.kcts-filter input[type="search"] {
+	box-sizing: border-box;
+	font: inherit;
+	max-width: 100%;
+	min-height: 2.75rem;
+	padding: 0.5rem 0.75rem;
+	width: 100%;
+}
+
+.kcts-filter--submit {
+	align-items: center;
+	flex: 0 0 auto;
+	flex-direction: row;
+	gap: 1rem;
+}
+
+.kcts-button {
+	cursor: pointer;
+	display: inline-block;
+	min-height: 2.75rem;
+	text-decoration: none;
+}
+
+/* List */
+.kcts-count {
+	font-size: 0.875em;
+	margin: 0 0 0.75rem;
+}
+
+.kcts-list {
+	border-top: 1px solid rgba(128, 128, 128, 0.35);
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.kcts-card {
+	border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+	margin: 0;
+	padding: 1rem 0;
+}
+
+.kcts-card__title {
+	display: inline-block;
+	font-size: 1.125em;
+	font-weight: 600;
+}
+
+/* Facts */
+.kcts-facts--list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem 1.25rem;
+	list-style: none;
+	margin: 0.35rem 0 0;
+	padding: 0;
+}
+
+.kcts-facts--list .kcts-facts__item {
+	font-size: 0.9375em;
+	margin: 0;
+}
+
+.kcts-facts--single {
+	border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+	display: grid;
+	gap: 0.75rem 1.5rem;
+	grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+	margin: 0 0 1.5rem;
+	padding: 0 0 1.25rem;
+}
+
+.kcts-facts--single .kcts-facts__item {
+	margin: 0;
+}
+
+.kcts-facts--single dt {
+	font-size: 0.875em;
+	font-weight: 600;
+	margin: 0;
+}
+
+.kcts-facts--single dd {
+	margin: 0;
+}
+
+/* Trial page */
+.kcts-section {
+	margin: 2rem 0 0;
+}
+
+.kcts-section h2 {
+	font-size: 1.375em;
+	margin: 0 0 0.75rem;
+}
+
+.kcts-closed-notice {
+	border-left: 4px solid currentColor;
+	margin: 0 0 1.5rem;
+	padding: 0.75rem 1rem;
+}
+
+.kcts-closed-notice p {
+	margin: 0;
+}
+
+.kcts-locations,
+.kcts-contacts {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.kcts-location {
+	border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+	display: flex;
+	flex-direction: column;
+	gap: 0.125rem;
+	padding: 0.75rem 0;
+}
+
+.kcts-location__facility {
+	font-weight: 600;
+}
+
+.kcts-location__status {
+	font-size: 0.875em;
+}
+
+.kcts-location__contacts,
+.kcts-contact {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem 1rem;
+}
+
+.kcts-contacts li {
+	margin: 0 0 0.5rem;
+}
+
+.kcts-contact__name {
+	font-weight: 600;
+}
+
+.kcts-locations-more summary {
+	cursor: pointer;
+	font-weight: 600;
+	padding: 0.75rem 0;
+}
+
+.kcts-interventions__type {
+	font-weight: 600;
+}
+
+.kcts-source {
+	border-top: 1px solid rgba(128, 128, 128, 0.35);
+	font-size: 0.875em;
+	margin: 2.5rem 0 0;
+	padding: 1rem 0 0;
+}
+
+.kcts-source p {
+	margin: 0 0 0.5rem;
+}
+
+/* Pagination */
+.kcts-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 1.5rem 0 0;
+}
+
+.kcts-pagination .page-numbers {
+	padding: 0.25rem 0.5rem;
+}
+
+.kcts-pagination .page-numbers.current {
+	font-weight: 700;
+}
+
+.kcts-empty {
+	margin: 0;
+}
